@@ -19,6 +19,7 @@ My LeetCode solutions
 | ------- | ------- |
 | [0283-move-zeroes](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -41,6 +42,7 @@ My LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
