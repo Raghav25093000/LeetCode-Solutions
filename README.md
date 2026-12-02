@@ -31,6 +31,7 @@ My LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0837-new-21-game](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0837-new-21-game/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -59,4 +60,16 @@ My LeetCode solutions
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0837-new-21-game](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0837-new-21-game/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0837-new-21-game](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0837-new-21-game/) | Medium |
+## Probability and Statistics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0837-new-21-game](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0837-new-21-game/) | Medium |
 <!---LeetCode Topics End-->
