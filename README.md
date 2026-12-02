@@ -43,6 +43,7 @@ My LeetCode solutions
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,6 +67,7 @@ My LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0837-new-21-game](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/0837-new-21-game/) | Medium |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Raghav25093000/LeetCode-Solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
